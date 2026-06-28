@@ -1,0 +1,165 @@
+🎨 Color Palette المقترحة
+Primary
+
+Medical Sky Blue
+
+#3B82F6
+
+Primary Light
+
+#60A5FA
+
+Primary Soft
+
+#DBEAFE
+
+Primary Background
+
+#F0F9FF
+
+Secondary
+
+Deep Navy
+
+#0F172A
+
+Secondary Light
+
+#1E3A8A
+
+Background
+
+#FFFFFF
+
+Surface
+
+#F8FAFC
+
+Border
+
+#E2E8F0
+
+Success
+
+#22C55E
+
+Warning
+
+#F59E0B
+
+Error
+
+#EF4444
+
+AI Accent
+
+Purple
+
+#7C3AED
+
+استخدمه فقط داخل صفحات الـ AI.
+
+Psychology
+Light Blue
+
+يعطي إحساس:
+
+Trust
+Cleanliness
+Healthcare
+Calm
+Professionalism
+Navy
+
+يعطي:
+
+Stability
+Confidence
+Premium Feeling
+White
+
+يعطي:
+
+Clean
+Modern
+Spacious
+Purple
+
+يعطي:
+
+Intelligence
+Artificial Intelligence
+Innovation
+Gradient
+
+Primary
+
+#60A5FA
+
+↓
+
+#3B82F6
+
+Hero
+
+#EFF6FF
+
+↓
+
+#DBEAFE
+
+↓
+
+#FFFFFF
+
+AI
+
+#7C3AED
+
+↓
+
+#A855F7
+Buttons
+
+Primary
+
+Blue Filled
+
+Secondary
+
+White
+
+Outline Blue
+
+Ghost
+
+Transparent
+
+Cards
+
+White
+
+Very Soft Blue Border
+
+Soft Shadow
+
+Hero
+
+Background
+
+Very Soft Blue Gradient
+
+مع
+
+Floating Glass Elements
+
+و
+
+Medical Shapes
+
+بدل ما تعتمد على لون واحد، اعمل Dual Primary Identity:
+
+🔵 Medical Blue (70%) → اللون الرئيسي في كل الموقع.
+⚪ White (20%) → للخلفيات والمساحات.
+🔷 Deep Navy (8%) → للأزرار، الـ Navbar، الـ Footer.
+🟣 Purple (2%) → فقط لعناصر الذكاء الاصطناعي.

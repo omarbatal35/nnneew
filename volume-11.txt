@@ -1,0 +1,686 @@
+📘 Healthcare AI Platform Design Bible
+Volume 11 — Responsive Bible
+
+Version 1.0
+
+Mission
+
+The interface must never look "shrunk."
+
+Every device should feel like the platform was originally designed for it.
+
+Chapter 1 — Responsive Philosophy
+
+Responsive Design is not
+
+Resize
+
+Responsive Design is
+
+Recompose
+
+Every layout adapts intelligently.
+
+Never simply scale.
+
+Design Goals
+
+Users should feel
+
+Native
+
+↓
+
+Comfortable
+
+↓
+
+Fast
+
+↓
+
+Focused
+
+↓
+
+Effortless
+
+regardless of device.
+
+Chapter 2 — Supported Devices
+
+The platform officially supports
+
+Desktop XL
+3840
+3440
+2560
+Desktop
+1920
+1728
+1600
+1440
+Laptop
+1366
+1280
+Tablet Landscape
+1368
+1194
+1024
+Tablet Portrait
+1024
+834
+768
+Mobile Large
+430
+428
+414
+412
+Mobile Standard
+393
+390
+375
+360
+Small Mobile
+320
+Foldables
+
+Supported.
+
+Portrait
+
+Landscape
+
+Half-open
+
+Chapter 3 — Breakpoint System
+
+Instead of CSS breakpoints only
+
+We define design breakpoints.
+
+Name	Width
+XS	320–479
+SM	480–767
+MD	768–1023
+LG	1024–1279
+XL	1280–1439
+2XL	1440–1919
+3XL	1920+
+
+Every component references these.
+
+Chapter 4 — Container Rules
+
+Landing
+
+Maximum
+
+1440px
+
+Dashboard
+
+Maximum
+
+1680px
+
+Medical Reader
+
+960px
+
+Articles
+
+860px
+
+Chat
+
+820px
+
+Never allow unlimited stretching.
+
+Chapter 5 — Grid Adaptation
+
+Desktop
+
+12 columns
+
+Tablet
+
+8 columns
+
+Mobile
+
+4 columns
+
+Cards never shrink below readable sizes.
+
+Chapter 6 — Typography Scaling
+
+Hero
+
+Desktop
+
+72px
+
+↓
+
+Tablet
+
+56px
+
+↓
+
+Mobile
+
+40px
+
+Section Titles
+
+48
+
+↓
+
+40
+
+↓
+
+32
+
+Body
+
+18
+
+↓
+
+17
+
+↓
+
+16
+
+Captions
+
+14
+
+↓
+
+14
+
+↓
+
+13
+
+Never go below 13px.
+
+Chapter 7 — Navigation Adaptation
+Desktop
+
+Floating Top Navigation
+
+Sidebar (Dashboards)
+
+Tablet
+
+Collapsed Sidebar
+
+Floating Header
+
+Mobile
+
+Bottom Navigation
+
+Floating Action Button
+
+Drawer Menu
+
+No tiny menus.
+
+Chapter 8 — Landing Page Adaptation
+
+Desktop
+
+Split Hero
+
+Text Left
+
+Visual Right
+
+Tablet
+
+60/40
+
+Mobile
+
+Stack
+
+Text
+
+↓
+
+Search
+
+↓
+
+Buttons
+
+↓
+
+Illustration
+
+↓
+
+Floating Cards
+
+Hero remains emotional.
+
+Never compressed.
+
+Chapter 9 — Dashboard Adaptation
+
+Desktop
+
+Sidebar
+
+Main Content
+
+Widgets
+
+Laptop
+
+Smaller sidebar
+
+Two-column widgets
+
+Tablet
+
+Collapsible sidebar
+
+Single dashboard flow
+
+Mobile
+
+Dashboard becomes
+
+Timeline
+
+Quick Actions
+
+Cards
+
+No tiny widgets.
+
+Chapter 10 — Card Behavior
+
+Cards
+
+Desktop
+
+Multiple per row.
+
+Tablet
+
+2 per row.
+
+Mobile
+
+1 per row.
+
+Never make cards narrower than 280px.
+
+Chapter 11 — AI Chat Adaptation
+
+Desktop
+
+Split Layout
+
+Conversation
+
+Context Panel
+
+Tablet
+
+Collapsible Context
+
+Mobile
+
+Conversation Full Width
+
+Context Drawer
+
+Voice button becomes floating.
+
+Chapter 12 — Search Adaptation
+
+Desktop
+
+Large Hero Search
+
+Tablet
+
+Compact Search
+
+Mobile
+
+Sticky Search
+
+Always visible.
+
+Filters open as bottom sheet.
+
+Chapter 13 — Doctor Search
+
+Desktop
+
+Filters
+
+Map
+
+Cards
+
+Tablet
+
+Filters Collapse
+
+Map Optional
+
+Mobile
+
+Cards
+
+↓
+
+Map Toggle
+
+↓
+
+Bottom Sheet Filters
+
+Chapter 14 — Doctor Profile
+
+Desktop
+
+Profile Left
+
+Information Right
+
+Booking Sticky
+
+Mobile
+
+Profile
+
+↓
+
+Booking
+
+↓
+
+Reviews
+
+↓
+
+About
+
+↓
+
+Availability
+
+No horizontal scrolling.
+
+Chapter 15 — Booking Flow
+
+Desktop
+
+Multi-step Timeline
+
+Tablet
+
+Wizard
+
+Mobile
+
+Step Cards
+
+Progress Bar
+
+Sticky Continue Button
+
+Chapter 16 — Tables
+
+Desktop
+
+Real Tables.
+
+Tablet
+
+Responsive Tables.
+
+Mobile
+
+Cards.
+
+Never horizontal scrolling unless absolutely necessary.
+
+Chapter 17 — Charts
+
+Desktop
+
+Full analytics.
+
+Tablet
+
+Simplified.
+
+Mobile
+
+Essential metrics only.
+
+Tap for details.
+
+Chapter 18 — Forms
+
+Desktop
+
+Two columns.
+
+Tablet
+
+Adaptive.
+
+Mobile
+
+Single column.
+
+Large inputs.
+
+Large spacing.
+
+Chapter 19 — Buttons
+
+Desktop
+
+Auto width.
+
+Tablet
+
+Comfortable.
+
+Mobile
+
+Primary actions
+
+Full Width.
+
+Touch target
+
+Minimum
+
+48×48px.
+
+Chapter 20 — Images
+
+Desktop
+
+Large editorial images.
+
+Tablet
+
+Balanced.
+
+Mobile
+
+Crop intelligently.
+
+Never distort.
+
+Chapter 21 — Decorative Elements
+
+Desktop
+
+Full decorative system.
+
+Tablet
+
+Reduce density.
+
+Mobile
+
+Minimal.
+
+Never remove identity completely.
+
+Chapter 22 — Motion Adaptation
+
+Desktop
+
+Full motion system.
+
+Tablet
+
+Reduced parallax.
+
+Mobile
+
+Optimized motion.
+
+Lower GPU cost.
+
+Chapter 23 — Foldable Devices
+
+Support
+
+Half-open mode.
+
+Dual-pane layouts.
+
+Adaptive navigation.
+
+Preserve continuity when folding/unfolding.
+
+Chapter 24 — Orientation
+
+Landscape
+
+Show more information.
+
+Portrait
+
+Prioritize actions.
+
+No broken layouts.
+
+Chapter 25 — Safe Areas
+
+Respect
+
+iPhone Dynamic Island.
+
+Android gesture navigation.
+
+Notches.
+
+Rounded corners.
+
+System bars.
+
+Floating buttons never overlap unsafe zones.
+
+Chapter 26 — Keyboard Behavior
+
+Forms
+
+Inputs remain visible.
+
+Sticky CTA adjusts.
+
+No hidden fields.
+
+Chat automatically scrolls to latest message.
+
+Chapter 27 — Performance Budgets
+
+Desktop
+
+Rich visuals allowed.
+
+Tablet
+
+Reduce decorative density.
+
+Mobile
+
+Prioritize interaction speed over visual complexity.
+
+Lazy load non-critical imagery.
+
+Reduce continuous animations.
+
+Chapter 28 — Offline Adaptation
+
+Show cached data.
+
+Offline banner.
+
+Retry controls.
+
+Disable unavailable actions gracefully.
+
+Chapter 29 — Accessibility Across Devices
+
+Touch targets ≥ 48px.
+
+Dynamic text scaling supported.
+
+High contrast mode respected.
+
+Reduced motion honored.
+
+Screen readers fully supported.
+
+Keyboard navigation for tablets with external keyboards.
+
+Chapter 30 — Responsive Quality Checklist
+
+Every screen must pass:
+
+No horizontal scrolling.
+No clipped content.
+No overlapping components.
+No unreadable text.
+Primary CTA visible without hunting.
+Forms usable with one thumb on mobile.
+AI chat fully functional on all devices.
+Dashboard widgets remain meaningful after rearrangement.
+Decorative elements never interfere with usability.
+Performance remains smooth across supported devices.
+Responsive Design Manifesto
+
+The user should never think:
+
+"This is the mobile version."
+
+Instead, they should feel:
+
+"This app was designed specifically for my device."
+
+Every layout is intentionally recomposed—not merely resized.

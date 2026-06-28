@@ -1,0 +1,611 @@
+📘 Healthcare AI Platform Design Bible
+Volume 2 — Complete Design System
+
+Version: 1.0
+
+Chapter 1 — Design Philosophy
+
+The design system should not be a collection of colors and components.
+
+It should behave like a living ecosystem.
+
+Every component must feel like it belongs to the same family.
+
+Every page must feel handcrafted rather than assembled.
+
+Chapter 2 — Brand Colors
+Philosophy
+
+لدينا شخصيتان رئيسيتان:
+
+🌞 Hope (Golden)
+
+ويمثل
+
+Hope
+Recovery
+Warmth
+Humanity
+🌌 Trust (Deep Navy)
+
+ويمثل
+
+Stability
+Medical Accuracy
+Trust
+Professionalism
+
+اللونين لا يتنافسان.
+
+بل يكملان بعضهما.
+
+Primary Palette (Golden)
+
+هذا هو لون الصفحة الرئيسية.
+
+Golden 50-900
+50  #FFFDF5
+100 #FFF9E6
+200 #FFF0BF
+300 #FFE58F
+400 #FFD85F
+500 #F9C846
+600 #EAB308
+700 #C68A04
+800 #A16B02
+900 #7A5102
+
+الاستخدام:
+
+Golden 600
+
+هو Brand Color
+
+Golden 50
+
+خلفيات
+
+Golden 100
+
+Hero
+
+Golden 200
+
+Glass
+
+Golden 500
+
+Buttons
+
+Golden 700
+
+Hover
+
+Secondary Palette (Medical Navy)
+50  #F3F6FA
+100 #E7EDF5
+200 #C9D6E8
+300 #A3B7D4
+400 #6F8FB8
+500 #446C97
+600 #284E78
+700 #1F3A5F
+800 #182743
+900 #0D1627
+
+الاستخدام
+
+Dashboard
+
+Sidebar
+
+Header
+
+Navigation
+
+Charts
+
+Forms
+
+Cards
+
+Doctor UI
+
+Accent Palette
+
+وهنا السر.
+
+بدلاً من لون Accent واحد.
+
+سنستخدم
+
+Micro Accent System
+
+Sky
+#38BDF8
+
+للروابط
+
+Charts
+
+Hover
+
+Emerald
+#10B981
+
+نجاح
+
+Recovery
+
+Healthy
+
+Coral
+#FB7185
+
+Highlights
+
+Testimonials
+
+Avatar Rings
+
+Lavender
+#8B5CF6
+
+AI Only
+
+Aqua
+#06B6D4
+
+Medical Analytics
+
+Orange
+#F97316
+
+Urgency
+
+لكن ليس Critical
+
+Chapter 3 — Neutral System
+
+بدلاً من
+
+Gray
+
+1
+
+2
+
+3
+
+سنبني Neutral محترم.
+
+Gray 25
+
+#FCFCFD
+
+Gray 50
+
+#F8FAFC
+
+Gray100
+
+#F1F5F9
+
+Gray200
+
+#E2E8F0
+
+Gray300
+
+#CBD5E1
+
+Gray400
+
+#94A3B8
+
+Gray500
+
+#64748B
+
+Gray600
+
+#475569
+
+Gray700
+
+#334155
+
+Gray800
+
+#1E293B
+
+Gray900
+
+#0F172A
+Chapter 4 — AI Identity
+
+هذا الجزء لا يستخدم إلا للذكاء الاصطناعي.
+
+Primary AI
+
+#8B5CF6
+
+Gradient
+
+#8B5CF6
+
+↓
+
+#6366F1
+
+Glass
+
+rgba(139,92,246,.08)
+
+Glow
+
+rgba(139,92,246,.22)
+
+Border
+
+rgba(139,92,246,.25)
+
+Particles
+
+#C4B5FD
+Chapter 5 — Status System
+
+Success
+
+#22C55E
+
+Warning
+
+#F59E0B
+
+Danger
+
+#EF4444
+
+Critical
+
+#B91C1C
+
+Information
+
+#0EA5E9
+
+Medical Emergency
+
+#991B1B
+Chapter 6 — Typography
+Font Pair
+
+Headings
+
+Space Grotesk
+
+Body
+
+Inter
+
+Medical Numbers
+
+JetBrains Mono
+Font Scale
+Display
+
+72
+
+Hero
+
+60
+
+H1
+
+48
+
+H2
+
+40
+
+H3
+
+32
+
+H4
+
+24
+
+H5
+
+20
+
+Body XL
+
+18
+
+Body
+
+16
+
+Small
+
+14
+
+Caption
+
+12
+Chapter 7 — Radius System
+XS
+
+6
+
+SM
+
+10
+
+MD
+
+16
+
+LG
+
+20
+
+XL
+
+28
+
+2XL
+
+36
+
+Full
+
+999px
+
+Cards
+
+16
+
+Buttons
+
+14
+
+Inputs
+
+14
+
+Dialogs
+
+28
+
+Chapter 8 — Shadows
+
+Soft
+
+0 2px 6px rgba(15,23,42,.04)
+
+Medium
+
+0 8px 24px rgba(15,23,42,.08)
+
+Large
+
+0 20px 50px rgba(15,23,42,.10)
+
+Floating
+
+0 35px 80px rgba(15,23,42,.14)
+Chapter 9 — Glassmorphism Rules
+
+Glass لا يستخدم في كل مكان.
+
+يستخدم فقط
+
+Hero
+
+AI
+
+Floating Cards
+
+Dialogs
+
+Glass Style
+
+background
+
+rgba(255,255,255,.72)
+
+backdrop-filter
+
+blur(18px)
+
+border
+
+1px solid rgba(255,255,255,.42)
+Chapter 10 — Gradient Library
+
+Hero
+
+White
+
+↓
+
+Golden50
+
+↓
+
+White
+
+AI
+
+Purple
+
+↓
+
+Blue
+
+CTA
+
+Golden
+
+↓
+
+Orange
+
+Analytics
+
+Blue
+
+↓
+
+Teal
+Chapter 11 — Spacing System
+
+Everything
+
+Uses
+
+8px Grid
+
+4
+
+8
+
+12
+
+16
+
+24
+
+32
+
+40
+
+48
+
+56
+
+64
+
+80
+
+96
+
+120
+
+160
+Chapter 12 — Layout Grid
+
+Desktop
+
+1440
+
+Container
+
+1280
+
+Columns
+
+12
+
+Gap
+
+32
+
+Tablet
+
+8
+
+Columns
+
+Mobile
+
+4
+
+Columns
+
+Chapter 13 — Iconography
+
+Only
+
+Lucide
+
+or
+
+Phosphor
+
+Stroke
+
+2px
+
+Rounded
+
+Outline
+
+Never use filled icons as the default style.
+
+Chapter 14 — Illustration Style
+
+Hybrid
+
+3D
+
+Flat
+
+Rounded
+
+Friendly
+
+Human
+
+Minimal
+
+Avoid cartoonish illustrations.
+
+Chapter 15 — Decorative Elements
+
+هذه هي البصمة الفنية للموقع.
+
+استخدم:
+
+Organic blobs بألوان ذهبية وزرقاء شفافة.
+خطوط منحنية رفيعة تربط العناصر (تشبه مسارات أو شبكات عصبية).
+دوائر صغيرة شفافة تتحرك ببطء في الخلفية.
+دوائر زجاجية (Glass Orbs) في أركان بعض الأقسام.
+أنماط مستوحاة من الحمض النووي (DNA) أو الموجات الحيوية (ECG) بشكل مجرد.
+أشعة ضوء ذهبية خفيفة في الـ Hero تعطي إحساسًا بالأمل.
+طبقات خلفية متداخلة (Layered Gradients) تمنح عمقًا بدون تشتيت.
+Chapter 16 — Component Tokens
+Primary Button
+Background: Golden 600
+Text: Navy 900
+Radius: 14px
+Padding: 14px × 24px
+Hover: Golden 700 + Lift 2px
+Active: Scale 0.98
+Secondary Button
+Background: Navy 700
+Text: White
+Hover: Navy 800
+AI Button
+Gradient: Purple → Indigo
+Soft glow on hover
+Cards
+White background
+Radius: 16px
+Border: Gray 200
+Shadow: Medium
+Hover: Lift + Slight shadow increase
+Chapter 17 — Theme Distribution
+
+لتحقيق التوازن بين الذهبي والكحلي:
+
+Landing Page: 60% White / 25% Golden / 10% Navy / 5% Accent Colors.
+Patient Dashboard: 55% White / 30% Navy / 10% Golden / 5% Accent.
+Doctor Dashboard: 50% White / 35% Navy / 10% Teal / 5% Accent.
+AI Features: White + Purple + Navy مع لمسات ذهبية بسيطة للحفاظ على الهوية.
+
+بهذا الشكل سيظل الذهبي هو الانطباع الأول، بينما يعطي الكحلي الثقة في الصفحات العملية، وتضيف الألوان الصغيرة الحيوية والتميز دون أن يصبح التصميم مزدحمًا.
